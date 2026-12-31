@@ -1,0 +1,120 @@
+{
+  "brand": "Calm Competence Dental",
+  "tagline": "Calm, clear dental care, booked at your pace",
+  "theme": "sky",
+  "notice": "",
+  "hero": {
+    "title": "Book your dental appointment without the stress",
+    "text": "Send us your name, phone, email, preferred clinician, date and time, and the clinic reviews your request personally. Booking is mobile-first and kept simple, so you can arrange your visit in a few quiet minutes.",
+    "cta": "Book an appointment"
+  },
+  "highlights": [
+    {
+      "icon": "📱",
+      "title": "Mobile-first booking",
+      "text": "The booking form is built for phones first, with a small set of fields and a clear flow. You choose your clinician, preferred date and preferred time."
+    },
+    {
+      "icon": "🧾",
+      "title": "A real person reviews every request",
+      "text": "Your appointment request is read by the clinic team, not an automated queue. The team sets the status of each request as it is handled."
+    },
+    {
+      "icon": "💬",
+      "title": "Questions welcome before you book",
+      "text": "Use the Ask a question form to send your name, email, clinic and question. It is a low-pressure way to get clarity before choosing a time."
+    }
+  ],
+  "services": [
+    {
+      "icon": "🦷",
+      "title": "Book an appointment",
+      "text": "Share your name, phone, email, preferred clinician, preferred date and preferred time in one short form. The clinic reviews it and follows up with you directly."
+    },
+    {
+      "icon": "❓",
+      "title": "Ask a question",
+      "text": "Send your name, email, clinic and question and the team will read it and respond. Useful if you are unsure which clinician or visit type suits you."
+    },
+    {
+      "icon": "👩‍⚕️",
+      "title": "Choose your clinician",
+      "text": "Pick the clinician you would like to see when you send your request. The clinic checks availability against your preferred date and time."
+    },
+    {
+      "icon": "🗓️",
+      "title": "Preferred date and time requests",
+      "text": "Tell us when suits you and the clinic confirms what it can offer. Your preferred slot is a request that the team reviews personally."
+    },
+    {
+      "icon": "🏥",
+      "title": "Choose your clinic",
+      "text": "The Ask a question form lets you point to the clinic you mean, so your message reaches the right team. You can also mention it in your booking request."
+    },
+    {
+      "icon": "🔁",
+      "title": "Returning patient requests",
+      "text": "Already visit the clinic? Send a new booking request with your preferred clinician, date and time, and the team will pick it up from there."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Send your request",
+      "text": "Fill in the Book an appointment form with your name, phone, email, clinician, preferred date and preferred time."
+    },
+    {
+      "title": "The clinic reviews it",
+      "text": "A member of the clinic team reads your request and sets its status as it moves through their list."
+    },
+    {
+      "title": "You hear back directly",
+      "text": "The team contacts you using the details you gave to confirm what can be arranged."
+    }
+  ],
+  "about": {
+    "title": "Calm competence, from the first click",
+    "paragraphs": [
+      "The clinic was built around a simple idea: dental care should feel steady and unhurried, starting with how you arrange it. The website keeps the booking journey short and readable, so you are not asked for more than the clinic needs to respond.",
+      "Every request is reviewed by the clinic team, who set the status of each one as it is worked through. That means your appointment request and your questions land with people, not with an automated system, and the reply comes to you directly."
+    ],
+    "values": [
+      {
+        "icon": "🧘",
+        "title": "Calm by design",
+        "text": "Few fields, plain language and no pressure, so arranging a visit feels manageable."
+      },
+      {
+        "icon": "🎯",
+        "title": "Clinical focus",
+        "text": "The team concentrates on getting the details right and responding clearly to each request."
+      },
+      {
+        "icon": "🤝",
+        "title": "Straightforward contact",
+        "text": "You send the information once, and the clinic replies using the details you provided."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do I book an appointment?",
+      "a": "Use the Book an appointment form and send your name, phone, email, preferred clinician, preferred date and preferred time. The clinic team reviews your request and contacts you to confirm what can be arranged."
+    },
+    {
+      "q": "What happens after I send my request?",
+      "a": "The clinic team reads it and sets its status as they work through it. You will hear back from the team using the phone or email you gave in the form."
+    },
+    {
+      "q": "Can I change or cancel my appointment on the website?",
+      "a": "The website does not change or cancel appointments. Send the Ask a question form or contact the clinic directly and the team will help you with your request."
+    },
+    {
+      "q": "Can I ask something before booking?",
+      "a": "Yes. Use the Ask a question form with your name, email, clinic and question, and the team will read it and respond before you commit to a date."
+    }
+  ],
+  "contact": {
+    "title": "Send your request to the clinic team",
+    "text": "Use the Book an appointment form for a visit request or the Ask a question form for anything else, and the clinic team will get back to you directly."
+  }
+}
