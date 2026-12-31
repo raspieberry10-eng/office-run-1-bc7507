@@ -1,0 +1,194 @@
+{
+  "title": "Dental Booking",
+  "link": "Book",
+  "collections": [
+    {
+      "name": "clinics",
+      "label": "Our clinics",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Clinic",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "area",
+          "label": "Area",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "opening_hours",
+          "label": "Opening hours",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "booking_notes",
+          "label": "Booking notes",
+          "type": "textarea",
+          "required": false
+        }
+      ],
+      "seed": [
+        {
+          "name": "Branch 1",
+          "area": "City centre",
+          "opening_hours": "Weekdays 09:00-18:00"
+        },
+        {
+          "name": "Branch 2",
+          "area": "North district",
+          "opening_hours": "Weekdays 08:00-17:00"
+        },
+        {
+          "name": "Branch 3",
+          "area": "South district",
+          "opening_hours": "Weekdays 10:00-19:00"
+        },
+        {
+          "name": "Branch 4",
+          "area": "East district",
+          "opening_hours": "Weekdays 09:00-16:00"
+        }
+      ]
+    },
+    {
+      "name": "doctors",
+      "label": "Our clinicians",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Clinician",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "specialty",
+          "label": "Specialty",
+          "type": "choice",
+          "required": true,
+          "options": [
+            "General dentistry",
+            "Orthodontics",
+            "Paediatric dentistry",
+            "Dental surgery",
+            "Hygiene"
+          ]
+        },
+        {
+          "name": "clinic",
+          "label": "Clinic",
+          "type": "ref",
+          "required": true,
+          "from": "clinics"
+        },
+        {
+          "name": "availability",
+          "label": "Usual availability",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "seed": [
+        {
+          "name": "General Dentist",
+          "availability": "Weekday mornings"
+        },
+        {
+          "name": "Orthodontist",
+          "availability": "Weekday afternoons"
+        },
+        {
+          "name": "Paediatric Dentist",
+          "availability": "Weekdays"
+        },
+        {
+          "name": "Dental Hygienist",
+          "availability": "Weekday mornings"
+        }
+      ]
+    },
+    {
+      "name": "appointments",
+      "label": "Book an appointment",
+      "kind": "request",
+      "fields": [
+        {
+          "name": "patient",
+          "label": "Your name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": false
+        },
+        {
+          "name": "doctor",
+          "label": "Clinician",
+          "type": "ref",
+          "required": true,
+          "from": "doctors"
+        },
+        {
+          "name": "date",
+          "label": "Preferred date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "time",
+          "label": "Preferred time",
+          "type": "time",
+          "required": true
+        }
+      ],
+      "seed": []
+    },
+    {
+      "name": "questions",
+      "label": "Ask a question",
+      "kind": "request",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Your name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "clinic",
+          "label": "Clinic",
+          "type": "ref",
+          "required": false,
+          "from": "clinics"
+        },
+        {
+          "name": "message",
+          "label": "Your question",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "seed": []
+    }
+  ]
+}
